@@ -15,11 +15,30 @@
   <meta property="og:locale" content="pt_BR">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://pancosta.github.io/">
-  <style>body{font-family:system-ui,sans-serif;background:#0E1522;color:#E5EBF3;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center}a{color:#4CC28A}</style>
-  <!-- Endereço para compartilhar (LinkedIn não gera prévia de *.workers.dev): leva ao portfólio. -->
-  <script>location.replace('https://pancosta.noprumo.workers.dev/' + location.search + location.hash);</script>
+  <style>
+    body{font-family:system-ui,'Segoe UI',sans-serif;background:#0E1522;color:#E5EBF3;display:grid;place-items:center;min-height:100vh;margin:0;padding:24px;box-sizing:border-box}
+    main{max-width:34rem}
+    h1{font-size:2.4rem;margin:0 0 .3rem}
+    .role{color:#4CC28A;font-weight:700;font-size:1.25rem;margin:0 0 1rem}
+    p{color:#9AA8BC;line-height:1.6}
+    a.btn{display:inline-block;margin-top:.5rem;padding:.7rem 1.2rem;border-radius:6px;background:#E5EBF3;color:#0E1522;font-weight:700;text-decoration:none}
+  </style>
 </head>
 <body>
-  <p>Abrindo o portfólio… <a href="https://pancosta.noprumo.workers.dev/">pancosta.noprumo.workers.dev</a></p>
+  <main>
+    <h1>Gustavo Dantas</h1>
+    <p class="role">Desenvolvedor Full Stack</p>
+    <p>Projetos de front-end e back-end, feitos sozinho e em equipe: Laravel, JavaScript, Node.js, Rust e Python.
+      Demonstrações verificadas, com login em um clique.</p>
+    <a class="btn" href="https://pancosta.noprumo.workers.dev/">Abrir o portfólio</a>
+  </main>
+  <script>
+    // Endereço para compartilhar: o LinkedIn não aceita *.workers.dev. Pessoas seguem direto para o portfólio;
+    // robôs e navegadores automatizados (prévia de link) ficam nesta página, que tem título, descrição e imagem.
+    var ua = navigator.userAgent;
+    if (!/bot|crawl|spider|preview|headless|linkedin|facebookexternalhit|embedly|iframely|whatsapp|slack|discord|telegram|lighthouse/i.test(ua) && !navigator.webdriver) {
+      location.replace('https://pancosta.noprumo.workers.dev/' + location.search + location.hash);
+    }
+  </script>
 </body>
 </html>
